@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "frontend-ui-engineering",
+  "version": "1.1.0",
+  "description": "Rules and checks for building web UI that is fast, stable, accessible and cross-browser, and for profiling it before the PR.",
+  "author": {
+    "name": "0xka13b",
+    "url": "https://github.com/0xka13b"
+  },
+  "homepage": "https://github.com/0xka13b/frontend-ui-engineering",
+  "repository": "https://github.com/0xka13b/frontend-ui-engineering",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "ui",
+    "react",
+    "css",
+    "performance",
+    "accessibility",
+    "design-system",
+    "i18n"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Frontend UI Engineering",
+        "shortDescription": "Build fast, accessible web UI",
+        "longDescription": "A skill for building and reviewing web UI with React and CSS, with the checks that prove it works.\n\nIt holds 13 rules that act as gates: design-system components stay dumb, missing primitives go into the design system first, motion is CSS before JavaScript, ResizeObserver and IntersectionObserver replace scroll and resize handlers, components lay out with container queries, and every UI change is profiled for forced reflows, layout shifts and wasted renders before the pull request.\n\nReference guides cover performance (layout thrashing, layout shifts, long lists, server rendering and hydration, React re-render discipline), step-by-step profiling in browser DevTools, motion (when not to animate, curves, durations, springs, reduced motion), accessibility to WCAG 2.2 AA, cross-browser traps, internationalization and right-to-left text, design-system boundaries, and a scored P0 to P3 UI review.",
+        "developerName": "0xka13b",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Interactive",
+          "Write"
+        ],
+        "websiteURL": "https://github.com/0xka13b/frontend-ui-engineering",
+        "supportURL": "https://github.com/0xka13b/frontend-ui-engineering/issues",
+        "privacyPolicyURL": "https://github.com/0xka13b/frontend-ui-engineering/blob/main/PRIVACY.md",
+        "defaultPrompt": [
+          "Review this page against the frontend UI engineering rules",
+          "Profile this UI change for forced reflows and layout shifts",
+          "Build this component accessible and CSS-first"
+        ],
+        "brandColor": "#5B8CFF",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
