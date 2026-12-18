@@ -1,0 +1,13 @@
+{
+  "name": "frontend-ui-engineering",
+  "version": "1.0.0",
+  "description": "Rules and checks for building web UI that is fast, stable, accessible and cross-browser: dumb design-system components, CSS-first motion, observers over scroll and resize handlers, container queries, layout-shift and reflow profiling, WCAG 2.2 AA, RTL and i18n.",
+  "author": {
+    "name": "0xka13b",
+    "url": "https://github.com/0xka13b"
+  },
+  "homepage": "https://github.com/0xka13b/frontend-ui-engineering",
+  "repository": "https://github.com/0xka13b/frontend-ui-engineering",
+  "license": "MIT",
+  "keywords": ["frontend", "ui", "react", "css", "performance", "accessibility", "design-system", "skill"]
+}

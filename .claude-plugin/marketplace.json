@@ -1,0 +1,15 @@
+{
+  "name": "0xka13b-skills",
+  "description": "Agent skills by 0xka13b",
+  "owner": {
+    "name": "0xka13b",
+    "url": "https://github.com/0xka13b"
+  },
+  "plugins": [
+    {
+      "name": "frontend-ui-engineering",
+      "source": "./",
+      "description": "Rules and checks for building fast, stable, accessible, cross-browser web UI"
+    }
+  ]
+}
