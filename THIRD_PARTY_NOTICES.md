@@ -2,7 +2,7 @@
 
 ## Emil Kowalski's animation skills
 
-Parts of `skills/frontend-ui-engineering/references/motion.md` (the frequency
+Parts of `plugins/frontend-ui-engineering/skills/frontend-ui-engineering/references/motion.md` (the frequency
 gate, the named purposes, and the curve, duration and spring guidance) are
 adapted from the animation skills written by Emil Kowalski, published in
 [emilkowalski/skills](https://github.com/emilkowalski/skills) and, as
@@ -35,7 +35,7 @@ SOFTWARE.
 
 ## impeccable
 
-The structure of `skills/frontend-ui-engineering/references/review.md`
+The structure of `plugins/frontend-ui-engineering/skills/frontend-ui-engineering/references/review.md`
 (review dimensions scored P0 to P3) follows the skill family in
 [pbakaus/impeccable](https://github.com/pbakaus/impeccable), licensed under
 the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The

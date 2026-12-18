@@ -33,7 +33,7 @@ for any framework.
 ## What's inside
 
 ```
-skills/frontend-ui-engineering/
+plugins/frontend-ui-engineering/skills/frontend-ui-engineering/
 ├── SKILL.md                    rules, working principles, definition of done
 └── references/
     ├── performance.md          CSS over JS, container queries, observers, layout
@@ -71,7 +71,8 @@ opens a reference file when the work touches that area.
 npx skills add https://github.com/0xka13b/frontend-ui-engineering
 ```
 
-**By hand**: copy `skills/frontend-ui-engineering/` into your agent's skills
+**By hand**: copy `plugins/frontend-ui-engineering/skills/frontend-ui-engineering/`
+into your agent's skills
 folder, for example `~/.claude/skills/` (Claude Code, all projects),
 `.claude/skills/` (Claude Code, one project) or `.agents/skills/` (agents
 that read the shared folder).

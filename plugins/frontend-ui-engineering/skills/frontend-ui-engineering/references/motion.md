@@ -35,8 +35,8 @@ indication**, **preventing a jarring change**, **explanation**, or
    `duration-*` and an easing.
 3. **The enter and exit the component library already carries** (for
    example Base UI's `data-starting-style` and `data-ending-style`, Radix's
-   `data-state`, or `tw-animate-css` classes). Don't animate a primitive
-   again at the call site.
+   `data-state`, or Tailwind animation utility classes). Don't animate a
+   primitive again at the call site.
 4. **A CSS `@keyframes` animation** for something that mounts or unmounts
    outside a primitive, or for constant motion (a progress bar, a spinner).
 5. **Newer CSS as progressive enhancement**: `@starting-style` with

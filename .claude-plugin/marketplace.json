@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "frontend-ui-engineering",
-      "source": "./",
+      "source": "./plugins/frontend-ui-engineering",
       "description": "Rules and checks for building fast, stable, accessible, cross-browser web UI"
     }
   ]

@@ -144,9 +144,9 @@ Nothing the person is looking at moves unless they moved it.
 
 ## 6. Long lists and heavy content
 
-- **A list that can pass about a hundred rows is virtualized** (for example
-  `@tanstack/react-virtual` or `react-window`), or pages in as it scrolls
-  with the sentinel watched by an `IntersectionObserver`.
+- **A list that can pass about a hundred rows is virtualized** with a
+  windowing library, or pages in as it scrolls with the sentinel watched by
+  an `IntersectionObserver`.
 - **Long content that is not virtualized** and sits off screen takes
   `content-visibility: auto` with a `contain-intrinsic-size`, so the browser
   skips its layout and paint until it is near. It is a progressive

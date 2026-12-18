@@ -107,12 +107,13 @@ flashes more than three times a second.
 
 ## Check it
 
-1. Run the linter's accessibility rules (for example `eslint-plugin-jsx-a11y`
-   or Biome's a11y group) and treat them as errors in the lines you touched.
+1. Run the linter's accessibility rules (the JSX accessibility rule set in
+   ESLint, or the a11y group in Biome) and treat them as errors in the lines
+   you touched.
 2. Walk the changed flow with the keyboard only: Tab, Shift+Tab, arrows,
    Enter, Space, Escape.
-3. Run axe (the axe DevTools extension, Lighthouse, or `@axe-core/playwright`
-   in tests) on the page and add no new violations.
+3. Run an axe scan of the page (in DevTools, through Lighthouse, or from
+   your end-to-end tests) and add no new violations.
 4. Give a new composite widget a screen reader pass: VoiceOver on macOS or
    iOS, NVDA on Windows, TalkBack on Android.
 5. Zoom to 200 % and resize to 320 px wide.

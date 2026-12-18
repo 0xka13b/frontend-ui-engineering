@@ -90,8 +90,8 @@ new PerformanceObserver((list) => {
 }).observe({ type: "long-animation-frame", buffered: true });
 ```
 
-For field data, the `web-vitals` library reports LCP, INP and CLS from real
-sessions. Good thresholds at the 75th percentile: LCP ≤ 2.5 s, INP ≤ 200 ms,
+For field data, collect LCP, INP and CLS from real sessions with a Core
+Web Vitals reporting library. Good thresholds at the 75th percentile: LCP ≤ 2.5 s, INP ≤ 200 ms,
 CLS ≤ 0.1. For your own content, aim for CLS 0, not 0.1.
 
 Lighthouse (DevTools or CI) is a useful smoke test for a cold load, but it
