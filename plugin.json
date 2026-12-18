@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "frontend-ui-engineering",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Rules and checks for building web UI that is fast, stable, accessible and cross-browser, and for profiling it before the PR.",
   "author": {
     "name": "0xka13b",
