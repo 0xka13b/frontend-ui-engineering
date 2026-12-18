@@ -45,9 +45,10 @@ and slide are all CSS keyed off that attribute.
 
 - **A component sizes itself from its container, not the viewport.** The
   same card can sit in a narrow sidebar, a split pane and a full page. Mark
-  the parent as a container (`container-type: inline-size`, or `@container`
-  in Tailwind, named when nested: `@container/card`) and style children with
-  `@container` rules (`@sm:` or `@md/card:` in Tailwind).
+  the parent as a container (`container-type: inline-size`, or the
+  `@container` class in Tailwind, given a name when containers nest) and
+  style children with `@container` rules (the `@sm:` and `@md:` variants in
+  Tailwind, which take that name too).
 - **Viewport breakpoints are for page-level layout only**: the app shell,
   navigation rails, the phone layout.
 - **Never measure a width in JavaScript to switch a layout**
@@ -214,8 +215,7 @@ this list.
 - **Effect dependencies.** An object or function recreated on every render
   re-runs the effect on every render, and a missing dependency reads stale
   values. Fix the dependency instead of silencing the lint rule.
-- **External stores** go through `useSyncExternalStore` or a selector (for
-  example React Query's `select`), so a component re-renders only for the
-  slice it reads.
+- **External stores** go through `useSyncExternalStore` or the store's own
+  selector, so a component re-renders only for the slice it reads.
 - **List keys** are stable ids, never the index, for a list that reorders,
   filters or pages.
