@@ -1,8 +1,8 @@
 # Privacy
 
-frontend-ui-engineering is a set of Markdown instructions and an icon. It
-contains no code that runs, makes no network requests, and collects, stores
-or sends no data of any kind.
+frontend-ui-engineering is a set of Markdown instructions. It contains no
+code that runs, makes no network requests, and collects, stores or sends no
+data of any kind.
 
 When you use the skill, your coding agent reads these files and applies them
 to your own code. What that agent and its provider do with your code and

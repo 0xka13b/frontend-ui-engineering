@@ -52,9 +52,6 @@ skills/frontend-ui-engineering/
     └── review.md               scored P0–P3 UI review
 ```
 
-The repository is also a plugin: `.claude-plugin/` holds the Claude Code
-manifests, and the root `plugin.json` follows the open Agent Plugins format.
-
 Only `SKILL.md` loads when the skill fires (about 2k tokens). The agent
 opens a reference file when the work touches that area.
 
